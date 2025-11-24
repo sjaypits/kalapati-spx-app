@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">kalapati</string>
+    <string name="title_activity_main">kalapati</string>
+    <string name="package_name">com.kalapati.app</string>
+    <string name="custom_url_scheme">com.kalapati.app</string>
+</resources>
